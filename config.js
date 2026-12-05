@@ -6,7 +6,7 @@
  */
 window.KANSHAN_CONFIG = {
   // Bearer 鉴权密钥，格式如 'Bearer xxxxxxxx'
-  ZHIHU_TOKEN: 'Bearer f9ca31e9b397af5031b34c771dbaf3857ede3268',
+  ZHIHU_TOKEN: 'XXXXXXX',
 
   // API 根地址。留空 '' 即直连 https://developer.zhihu.com；
   // 若遇 CORS，启动 node proxy.js 后填 'http://localhost:8787'
