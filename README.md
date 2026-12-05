@@ -74,7 +74,6 @@ Kanshan-Office-Escape/
 ├── proxy.js            # 可选 CORS 代理
 ├── three.module.js     # Three.js 本地副本（三级兜底）
 ├── js/
-│   ├── game.js               # 主逻辑：场景 / 战斗 / 敌人 AI / HUD / 主循环
 │   ├── character-models.js   # 人物模型与动画（骨骼动画敌人 + 程序化 8 骨兜底）
 │   ├── props.js              # CC0 办公家具道具与可破坏登记
 │   ├── rooms.js              # 房间布局、隔墙、门洞、装修件
